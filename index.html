@@ -363,6 +363,7 @@ const GEM_PACKS = [
   { gems: 2500, thb: 299 }, { gems: 6500, thb: 729 }, { gems: 14000, thb: 1450 }, { gems: 30000, thb: 2990 },
 ];
 const THS = [19, 18, 17, 16, 15, 14, 13, 12, 11];   // newest town hall first
+const TH_IMG_V = 2;   // bump when a town hall picture changes, so browsers drop their old copy
 const thFromURL = () => { const n = Number(new URLSearchParams(location.search).get('th')); return THS.includes(n) ? n : THS[0]; };
 let curTH = thFromURL();
 const TIERS = [
@@ -497,7 +498,7 @@ function renderChrome() {
   document.documentElement.lang = lang;
   document.title = `${t('title')} · KLAWKLA`;
   $('t-title').textContent = t('title');
-  $('th-bar').innerHTML = THS.map(n => `<button type="button" class="th-btn" data-th="${n}" aria-current="${n === curTH}"><img src="images/th${n}.webp" alt="">${t('thName')(n)}</button>`).join('');
+  $('th-bar').innerHTML = THS.map(n => `<button type="button" class="th-btn" data-th="${n}" aria-current="${n === curTH}"><img src="images/th${n}.webp?v=${TH_IMG_V}" alt="">${t('thName')(n)}</button>`).join('');
   $('l-th').textContent = t('th');
   $('t-form').textContent = editingId ? t('editOffer') : t('newOffer');
   $('l-name').textContent = t('name');
@@ -535,7 +536,7 @@ function renderStrip() {
         <span class="name">${i[lang]}</span><span class="qty">×${fmt(o.items[i.id])}</span></li>`).join('')
       + (o.extraGems ? `<li><span class="ico">${gemIcon}</span><span class="name">${t('gems')}</span><span class="qty">×${fmt(o.extraGems)}</span></li>` : '');
     return `<article class="card${o.id === editingId ? ' is-editing' : ''}" data-tier="${v.tier}" data-id="${esc(o.id)}">
-      <div class="card-head"><h3>${esc(o.name || t('untitled'))}</h3>${o.th ? `<span class="th-tag"><img src="images/th${o.th}.webp" alt="">${t('thName')(o.th)}</span>` : `<span class="th-tag th-tag--all">${t('allTH')}</span>`}</div>
+      <div class="card-head"><h3>${esc(o.name || t('untitled'))}</h3>${o.th ? `<span class="th-tag"><img src="images/th${o.th}.webp?v=${TH_IMG_V}" alt="">${t('thName')(o.th)}</span>` : `<span class="th-tag th-tag--all">${t('allTH')}</span>`}</div>
       <ul class="card-items">${rows}</ul>
       <div class="card-foot">
         <div class="card-price"><span class="num">${fmt(o.price)}<small>${t('thb')}</small></span><span class="pct">${pctText(v.pct)}</span></div>
