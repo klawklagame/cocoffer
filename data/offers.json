@@ -188,5 +188,648 @@
       "petpotion": 2
     },
     "th": 19
+  },
+  {
+    "id": "2026-11-29-th17-busy-blacksmith-39",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 1500,
+      "glowy-ore": 80
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 200,
+      "starry-ore": 10
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 13500,
+      "starry-ore": 40,
+      "glowy-ore": 550
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-one-time-15",
+    "name": "การซื้อแบบครั้งเดียว!",
+    "date": "2026-11-29",
+    "price": 15,
+    "extraGems": 500,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-one-time-3x-15",
+    "name": "การซื้อแบบครั้งเดียว!",
+    "date": "2026-11-29",
+    "price": 15,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-wall-boost-579",
+    "name": "เสริมพลังกำแพง",
+    "date": "2026-11-29",
+    "price": 579,
+    "extraGems": 0,
+    "items": {
+      "wallring": 200
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-open-library-149",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-11-29",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 3,
+      "resourcepotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-bookworm-299",
+    "name": "หนอนหนังสือ",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "researchpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th17-master-builder-329",
+    "name": "ยอดนักสร้าง",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "petpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-11-29-th16-busy-blacksmith-39",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 1500,
+      "glowy-ore": 80
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th16-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 200,
+      "starry-ore": 10
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th16-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 13500,
+      "starry-ore": 40,
+      "glowy-ore": 550
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th16-generous-249",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-11-29",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "resourcepotion": 3
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th16-get-everything-299",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 4
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th16-town-plan-329",
+    "name": "วางผังเมือง",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th16-wall-boost-579",
+    "name": "เสริมพลังกำแพง",
+    "date": "2026-11-29",
+    "price": 579,
+    "extraGems": 0,
+    "items": {
+      "wallring": 200
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-11-29-th15-busy-blacksmith-39",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 1500,
+      "glowy-ore": 60
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th15-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 180,
+      "starry-ore": 10
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th15-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 13500,
+      "starry-ore": 40,
+      "glowy-ore": 550
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th15-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th15-mighty-hero-69",
+    "name": "ผู้กล้าทรงพลัง",
+    "date": "2026-11-29",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 1,
+      "petpotion": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th15-get-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "builderpotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th15-wall-boost-579",
+    "name": "เสริมพลังกำแพง",
+    "date": "2026-11-29",
+    "price": 579,
+    "extraGems": 0,
+    "items": {
+      "wallring": 200
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-11-29-th14-busy-blacksmith-39",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 1500,
+      "glowy-ore": 60
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th14-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 180,
+      "starry-ore": 10
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th14-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 13500,
+      "starry-ore": 40,
+      "glowy-ore": 550
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th14-generous-249",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-11-29",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 3
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th14-generous-299",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "builderpotion": 4
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th14-builder-potion-pack-329",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "petpotion": 4,
+      "gold": 15000000,
+      "darkelixir": 360000
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th14-wall-boost-579",
+    "name": "เสริมพลังกำแพง",
+    "date": "2026-11-29",
+    "price": 579,
+    "extraGems": 0,
+    "items": {
+      "wallring": 200
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-11-29-th13-busy-blacksmith-39",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 1500,
+      "glowy-ore": 60
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th13-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 180,
+      "starry-ore": 10
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th13-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 13500,
+      "starry-ore": 40,
+      "glowy-ore": 550
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th13-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th13-mighty-hero-69",
+    "name": "ผู้กล้าทรงพลัง",
+    "date": "2026-11-29",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 1,
+      "petpotion": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th13-get-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "builderpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th13-wall-boost-579",
+    "name": "เสริมพลังกำแพง",
+    "date": "2026-11-29",
+    "price": 579,
+    "extraGems": 0,
+    "items": {
+      "wallring": 200
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-11-29-th12-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 110,
+      "starry-ore": 10
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-11-29-th12-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 12500,
+      "starry-ore": 35,
+      "glowy-ore": 440
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-11-29-th12-get-everything-249",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-11-29",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "builderpotion": 4
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-11-29-th12-builder-potion-pack-299",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookofspells": 1,
+      "builderpotion": 4,
+      "researchpotion": 3
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-11-29-th12-hero-birth-329",
+    "name": "กำเนิดผู้กล้า",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 3
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-11-29-th11-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 110,
+      "starry-ore": 10
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-11-29-th11-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 12500,
+      "starry-ore": 35,
+      "glowy-ore": 440
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-11-29-th11-elixir-rush-39",
+    "name": "น้ำอมฤตเร่งด่วน",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "elixir": 5600000,
+      "researchpotion": 2
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-11-29-th11-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-11-29",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-11-29-th11-solo-battle-149",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-11-29",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 2,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-11-29-th11-one-time-15",
+    "name": "การซื้อแบบครั้งเดียว!",
+    "date": "2026-11-29",
+    "price": 15,
+    "extraGems": 500,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-11-29-th11-one-time-3x-15",
+    "name": "การซื้อแบบครั้งเดียว!",
+    "date": "2026-11-29",
+    "price": 15,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 11
   }
 ]
