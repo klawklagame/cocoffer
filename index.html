@@ -93,7 +93,7 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .seg button[aria-pressed="true"] { background: var(--raised); color: var(--ink); }
 
 /* Public read-only view */
-.public .panel, .public #btn-panel, .public #btn-export, .public #btn-import, .public .card-actions, .public .top .sync { display: none !important; }
+.public .panel, .public #btn-preview, .public #btn-panel, .public #btn-export, .public #btn-import, .public .card-actions, .public .top .sync { display: none !important; }
 .public .main { grid-template-columns: minmax(0, 1fr); }
 
 /* Layout */
@@ -219,6 +219,7 @@ select.input { appearance: none; cursor: pointer; background-image: linear-gradi
   <span class="spacer"></span>
   <button class="btn btn-info" id="btn-info" type="button" aria-label="วิธีคำนวณ" title="วิธีคำนวณ">i</button>
   <a class="btn btn--primary" id="btn-store" href="https://store.supercell.com/th/clashofclans?boost=KLAWKLA" target="_blank" rel="noopener">ไปยังสโตร์</a>
+  <a class="btn" id="btn-preview" href="public" target="_blank" rel="noopener"></a>
   <button class="btn" id="btn-panel" type="button" aria-controls="panel"></button>
   <button class="btn" id="btn-export" type="button"></button>
   <button class="btn" id="btn-import" type="button"></button>
@@ -367,7 +368,7 @@ const I18N = {
     untitled: 'Untitled offer', saveLbl: 'Save', overLbl: 'Overpay',
     synced: 'Synced', localOnly: 'This device only', syncFail: 'Could not reach the server. This change is saved on this device and will sync when the server is back.',
     mythic: 'Mythic', legendary: 'Legendary', great: 'Great', good: 'Good', okay: 'Okay', bad: 'Bad deal',
-    cats: { books: 'Books', potions: 'Potions', runes: 'Runes', ores: 'Ores', other: 'Other', resources: 'Resources' }, noValue: 'not valued', byAmount: 'by amount',
+    cats: { books: 'Books', potions: 'Potions', runes: 'Runes', ores: 'Ores', other: 'Other', resources: 'Resources' }, noValue: 'not valued', preview: 'Public preview', byAmount: 'by amount',
   },
   th: {
     title: 'ติดตามข้อเสนอ CoC', offers: 'ข้อเสนอ', order: 'จัดกลุ่มตามวันที่ · ใหม่สุดก่อน',
@@ -383,7 +384,7 @@ const I18N = {
     untitled: 'ข้อเสนอไม่มีชื่อ', saveLbl: 'ประหยัด', overLbl: 'จ่ายเกิน',
     synced: 'ซิงก์แล้ว', localOnly: 'เฉพาะเครื่องนี้', syncFail: 'เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ การเปลี่ยนแปลงนี้ถูกบันทึกในเครื่องนี้ และจะซิงก์เมื่อเซิร์ฟเวอร์กลับมา',
     mythic: 'ระดับเทพ', legendary: 'ตำนาน', great: 'คุ้มมาก', good: 'คุ้ม', okay: 'พอใช้', bad: 'ไม่คุ้ม',
-    cats: { books: 'ตำรา', potions: 'น้ำยา', runes: 'รูน', ores: 'แร่', other: 'อื่น ๆ', resources: 'ทรัพยากร' }, noValue: 'ไม่คิดมูลค่า', byAmount: 'ตามจำนวน',
+    cats: { books: 'ตำรา', potions: 'น้ำยา', runes: 'รูน', ores: 'แร่', other: 'อื่น ๆ', resources: 'ทรัพยากร' }, noValue: 'ไม่คิดมูลค่า', preview: 'ดูหน้าสาธารณะ', byAmount: 'ตามจำนวน',
   },
 };
 
@@ -491,6 +492,8 @@ function renderChrome() {
   $('main').classList.toggle('panel-off', !panelOpen);
   $('btn-panel').textContent = panelOpen ? t('hideForm') : t('showForm');
   $('btn-panel').setAttribute('aria-expanded', String(panelOpen));
+  $('btn-preview').textContent = t('preview');
+  $('btn-preview').href = 'public?th=' + curTH;   // what visitors see on the live site
   $('btn-export').textContent = t('exp');
   $('btn-import').textContent = t('imp');
   const shown = visibleOffers();
