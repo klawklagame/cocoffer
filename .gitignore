@@ -1,0 +1,10 @@
+# local-only: the editing server and editor settings never go to GitHub
+server.py
+*.py
+.claude/
+__pycache__/
+*.tmp
+.DS_Store
+
+# commercial fonts: local use only
+fonts/

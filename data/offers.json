@@ -1,0 +1,177 @@
+[
+  {
+    "id": "2026-11-21-gem-treasure",
+    "name": "ขุมทรัพย์อัญมณี",
+    "date": "2026-11-21",
+    "price": 69,
+    "extraGems": 600,
+    "items": {}
+  },
+  {
+    "id": "2026-11-21-gem-treasure-7000",
+    "name": "ขุมทรัพย์อัญมณี",
+    "date": "2026-11-21",
+    "price": 729,
+    "extraGems": 7000,
+    "items": {}
+  },
+  {
+    "id": "2026-11-21-gem-treasure-15000",
+    "name": "ขุมทรัพย์อัญมณี",
+    "date": "2026-11-21",
+    "price": 1450,
+    "extraGems": 15000,
+    "items": {}
+  },
+  {
+    "id": "2026-11-21-update-offer-95",
+    "name": "ข้อเสนออัปเดต!",
+    "date": "2026-11-21",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "bookoffighting": 1
+    }
+  },
+  {
+    "id": "2026-11-21-update-offer-149",
+    "name": "ข้อเสนออัปเดต!",
+    "date": "2026-11-21",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "builderpotion": 4
+    }
+  },
+  {
+    "id": "2026-11-21-update-offer-179",
+    "name": "ข้อเสนออัปเดต!",
+    "date": "2026-11-21",
+    "price": 179,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1
+    }
+  },
+  {
+    "id": "2026-11-21-update-offer-349",
+    "name": "ข้อเสนออัปเดต!",
+    "date": "2026-11-21",
+    "price": 349,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookoffighting": 1,
+      "bookofbuilding": 1,
+      "builderpotion": 2
+    }
+  },
+  {
+    "id": "2026-11-21-mega-update-pack-729",
+    "name": "แพ็คเมก้าอัปเดต",
+    "date": "2026-11-21",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 2,
+      "bookoffighting": 2,
+      "bookofbuilding": 1,
+      "runeofdarkelixir": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "builderpotion": 2
+    }
+  },
+  {
+    "id": "2026-11-29-wall-boost-579",
+    "name": "เสริมพลังกำแพง",
+    "date": "2026-11-29",
+    "price": 579,
+    "extraGems": 0,
+    "items": {
+      "wallring": 200
+    }
+  },
+  {
+    "id": "2026-11-29-busy-blacksmith-39",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-11-29",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 1500,
+      "glowy-ore": 80
+    }
+  },
+  {
+    "id": "2026-11-29-full-gear-115",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-11-29",
+    "price": 115,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5000,
+      "glowy-ore": 200,
+      "starry-ore": 10
+    }
+  },
+  {
+    "id": "2026-11-29-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-11-29",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 13500,
+      "starry-ore": 40,
+      "glowy-ore": 550
+    }
+  },
+  {
+    "id": "2026-11-29-hero-night-69",
+    "name": "ค่ำคืนแห่งผู้กล้า",
+    "date": "2026-11-29",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    }
+  },
+  {
+    "id": "2026-11-29-bookworm-249",
+    "name": "หนอนหนังสือ",
+    "date": "2026-11-29",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 2
+    }
+  },
+  {
+    "id": "2026-11-29-base-building-101-329",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-11-29",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "petpotion": 2
+    }
+  }
+]
