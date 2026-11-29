@@ -9,12 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap">
 <script>
-/* Public (read-only) view: anywhere other than this Mac or Tailscale, e.g. GitHub Pages,
-   or /public on the local server to preview what the live site shows. */
+/* Read-only view on the published site (or at /public). */
 (function () {
-  var h = location.hostname, local = /^(localhost|127\.|\[?::1\]?$|100\.)/.test(h) || /\.ts\.net$/.test(h);
-  if (!local || /\/public\/?$/.test(location.pathname) || location.protocol === 'file:') { document.documentElement.classList.add('public'); return; }
-  // the FC fonts live only on this Mac (not licensed for public hosting), so only the local page declares them
+  if (/\.github\.io$/.test(location.hostname) || /\/public\/?$/.test(location.pathname) || location.protocol === 'file:') { document.documentElement.classList.add('public'); return; }
   var st = document.createElement('style');
   st.textContent = '@font-face { font-family: "FC Krung Thep"; src: url("fonts/FCKrungThep-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }'
     + '@font-face { font-family: "FC Maha Nakhon Flat"; src: url("fonts/FCMahaNakhonFlat-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }'
@@ -34,7 +31,6 @@
   --font-display: "FC Krung Thep", "Noto Sans Thai", Tahoma, sans-serif;
   --font-text: "FC Maha Nakhon Flat", "Noto Sans Thai", Tahoma, sans-serif;
 }
-/* the FC fonts stay on this Mac (not licensed for public hosting); the public page uses free Noto Sans Thai */
 :root.public { --font-display: "Noto Sans Thai", Tahoma, sans-serif; --font-text: "Noto Sans Thai", Tahoma, sans-serif; }
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
@@ -383,7 +379,7 @@ let draft = {};          // itemId -> qty
 let editingId = null;
 let panelOpen = true;
 let dayOpen = {};        // date -> true/false the user chose; unset = only newest open
-let remote = false;      // true while the shared server list is reachable
+let remote = false;
 try { panelOpen = localStorage.getItem('cocoffer.panel') !== 'off'; } catch {}
 try { dayOpen = JSON.parse(localStorage.getItem('cocoffer.days') || '{}') || {}; } catch {}
 
@@ -745,12 +741,12 @@ if (PUBLIC) {
   resetForm();
 }
 
-/* ── Sync: server.py keeps one shared list for every device ── */
+/* ── Sync ── */
 const QUEUE_KEY = 'cocoffer.unsynced';
 const canSync = !PUBLIC && location.protocol.startsWith('http');
 let warned = false;
 let pending = 0;          // writes in flight; pulls wait so they cannot show a stale list
-let queue = {};           // id -> 'PUT' | 'DELETE': changes the server has not confirmed yet
+let queue = {};           // id -> 'PUT' | 'DELETE' not yet confirmed
 try { queue = JSON.parse(localStorage.getItem(QUEUE_KEY) || '{}') || {}; } catch {}
 const saveQueue = () => { try { localStorage.setItem(QUEUE_KEY, JSON.stringify(queue)); } catch {} };
 
@@ -782,7 +778,6 @@ function setRemote(on) { if (remote !== on) { remote = on; renderChrome(); } }
 async function pull() {
   if (!canSync || pending) return;
   try {
-    // changes made while the server was unreachable go up first, so the pull cannot erase them
     for (const [id, method] of Object.entries(queue)) { await request(method, id); delete queue[id]; saveQueue(); }
     const r = await fetch('api/offers', { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
