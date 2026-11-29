@@ -5,7 +5,8 @@
     "date": "2026-11-21",
     "price": 69,
     "extraGems": 600,
-    "items": {}
+    "items": {},
+    "th": 19
   },
   {
     "id": "2026-11-21-gem-treasure-7000",
@@ -13,7 +14,8 @@
     "date": "2026-11-21",
     "price": 729,
     "extraGems": 7000,
-    "items": {}
+    "items": {},
+    "th": 19
   },
   {
     "id": "2026-11-21-gem-treasure-15000",
@@ -21,7 +23,8 @@
     "date": "2026-11-21",
     "price": 1450,
     "extraGems": 15000,
-    "items": {}
+    "items": {},
+    "th": 19
   },
   {
     "id": "2026-11-21-update-offer-95",
@@ -32,7 +35,8 @@
     "items": {
       "bookofheroes": 1,
       "bookoffighting": 1
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-21-update-offer-149",
@@ -43,7 +47,8 @@
     "items": {
       "bookofbuilding": 1,
       "builderpotion": 4
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-21-update-offer-179",
@@ -55,7 +60,8 @@
       "bookofeverything": 1,
       "bookofbuilding": 1,
       "bookoffighting": 1
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-21-update-offer-349",
@@ -70,7 +76,8 @@
       "bookoffighting": 1,
       "bookofbuilding": 1,
       "builderpotion": 2
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-21-mega-update-pack-729",
@@ -87,7 +94,8 @@
       "runeofgold": 1,
       "runeofelixir": 1,
       "builderpotion": 2
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-wall-boost-579",
@@ -97,7 +105,8 @@
     "extraGems": 0,
     "items": {
       "wallring": 200
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-busy-blacksmith-39",
@@ -108,7 +117,8 @@
     "items": {
       "shiny-ore": 1500,
       "glowy-ore": 80
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-full-gear-115",
@@ -120,7 +130,8 @@
       "shiny-ore": 5000,
       "glowy-ore": 200,
       "starry-ore": 10
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-super-power-pack-299",
@@ -132,7 +143,8 @@
       "shiny-ore": 13500,
       "starry-ore": 40,
       "glowy-ore": 550
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-hero-night-69",
@@ -143,7 +155,8 @@
     "items": {
       "bookofheroes": 1,
       "resourcepotion": 1
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-bookworm-249",
@@ -157,7 +170,8 @@
       "bookofheroes": 2,
       "builderpotion": 4,
       "researchpotion": 2
-    }
+    },
+    "th": 19
   },
   {
     "id": "2026-11-29-base-building-101-329",
@@ -172,6 +186,7 @@
       "bookofheroes": 2,
       "bookoffighting": 1,
       "petpotion": 2
-    }
+    },
+    "th": 19
   }
 ]

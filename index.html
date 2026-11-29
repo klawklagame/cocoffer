@@ -99,6 +99,12 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .main.panel-off { grid-template-columns: minmax(0, 1fr); }
 .main.panel-off .panel { display: none; }
 .board { min-width: 0; display: flex; flex-direction: column; padding: 24px 0; }
+.th-bar { display: flex; gap: 8px; padding: 0 24px 16px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; flex: none; }
+.th-btn { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; width: 72px; padding: 8px 4px 6px; border: 1px solid var(--line); border-radius: 12px; background: transparent; color: var(--ink-subtle); font-family: var(--font-display); font-weight: 700; font-size: 13px; }
+.th-btn img { width: 44px; height: 44px; object-fit: contain; }
+.th-btn:hover { background: var(--surface); color: var(--ink); }
+.th-btn[aria-current="true"] { border-color: var(--elixir); background: var(--surface); color: var(--ink); }
+select.input { appearance: none; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--ink-subtle) 50%), linear-gradient(-45deg, transparent 50%, var(--ink-subtle) 50%); background-position: right 16px center, right 11px center; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 32px; }
 .board-head { display: flex; align-items: baseline; gap: 12px; padding: 0 24px 16px; }
 .board-head h2 { font-size: 20px; }
 .board-head span { color: var(--ink-subtle); font-size: 14px; }
@@ -121,6 +127,9 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .card.is-editing { border-color: var(--elixir); }
 .card-head { padding: 16px 16px 12px; }
 .card-head h3 { font-size: 17px; line-height: 24px; overflow-wrap: anywhere; }
+.th-tag { display: inline-flex; align-items: center; gap: 4px; height: 24px; margin-top: 6px; padding: 0 9px 0 4px; border-radius: 999px; background: var(--raised); color: var(--ink-muted); font-family: var(--font-display); font-weight: 700; font-size: 12px; }
+.th-tag img { width: 18px; height: 18px; object-fit: contain; }
+.th-tag--all { padding-left: 9px; }
 .card-head time { color: var(--ink-subtle); font-size: 13px; }
 .card-items { list-style: none; margin: 0; padding: 0 16px; overflow-y: auto; min-height: 0; scrollbar-width: thin; }
 .card-items li { display: flex; align-items: center; gap: 10px; padding: 5px 0; }
@@ -216,13 +225,17 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 
 <main class="main" id="main">
   <section class="board">
-    <div class="board-head"><h2 id="t-offers"></h2><span id="t-order"></span></div>
+    <nav class="th-bar" id="th-bar" aria-label="ทาวน์ฮอลล์"></nav>
     <div class="strip" id="strip"></div>
   </section>
 
   <aside class="panel" id="panel">
     <div class="panel-head"><h2 id="t-form"></h2></div>
     <div class="panel-body">
+      <div class="field">
+        <label class="label" for="f-th" id="l-th"></label>
+        <select class="input" id="f-th"></select>
+      </div>
       <div class="field">
         <label class="label" for="f-name" id="l-name"></label>
         <input class="input" id="f-name" type="text" autocomplete="off">
@@ -320,6 +333,9 @@ const GEM_PACKS = [
   { gems: 80, thb: 15 }, { gems: 500, thb: 69 }, { gems: 1200, thb: 149 }, { gems: 1850, thb: 219 },
   { gems: 2500, thb: 299 }, { gems: 6500, thb: 729 }, { gems: 14000, thb: 1450 }, { gems: 30000, thb: 2990 },
 ];
+const THS = [19, 18, 17, 16, 15, 14, 13, 12, 11];   // newest town hall first
+const thFromURL = () => { const n = Number(new URLSearchParams(location.search).get('th')); return THS.includes(n) ? n : THS[0]; };
+let curTH = thFromURL();
 const TIERS = [
   { key: 'legendary', min: 80 }, { key: 'great', min: 60 }, { key: 'good', min: 40 },
   { key: 'okay', min: 20 }, { key: 'bad', min: -Infinity },
@@ -332,7 +348,7 @@ const I18N = {
     newOffer: 'New offer', editOffer: 'Edit offer', name: 'Offer name', date: 'Date', price: 'Price (THB)',
     extra: 'Extra gems (gems in the offer, or unlisted items)', save: 'Save offer', update: 'Update offer',
     reset: 'Clear', cancel: 'Cancel', showForm: '+ New offer', hideForm: 'Hide form', edit: 'Edit', editing: 'Editing…', del: 'Delete', exp: 'Export', imp: 'Import',
-    thb: 'THB', gems: 'Gems', worth: 'Worth', empty: 'No offers yet. Add the first one from the panel.', emptyPublic: 'No offers yet.',
+    thb: 'THB', gems: 'Gems', worth: 'Worth', empty: 'No offers yet. Add the first one from the panel.', emptyPublic: 'No offers yet.', emptyTH: n => `No offers for TH${n} yet.`, th: 'Town Hall', allTH: 'All TH',
     hintItems: 'Add items to see the value', hintPrice: 'Enter the price to see the value',
     save_n: (x, o) => `Save ${x} THB vs ${o} THB in gems`, over_n: (x, o) => `Overpay ${x} THB vs ${o} THB in gems`,
     stats: (n, avg) => `${n} offer${n === 1 ? '' : 's'} · avg ${avg}%`,
@@ -348,7 +364,7 @@ const I18N = {
     newOffer: 'เพิ่มข้อเสนอ', editOffer: 'แก้ไขข้อเสนอ', name: 'ชื่อข้อเสนอ', date: 'วันที่', price: 'ราคา (บาท)',
     extra: 'เพชรเพิ่มเติม (เพชรในแพ็ค หรือไอเทมที่ไม่มีในรายการ)', save: 'บันทึกข้อเสนอ', update: 'อัปเดตข้อเสนอ',
     reset: 'ล้าง', cancel: 'ยกเลิก', showForm: '+ เพิ่มข้อเสนอ', hideForm: 'ซ่อนแผง', edit: 'แก้ไข', editing: 'กำลังแก้ไข…', del: 'ลบ', exp: 'ส่งออก', imp: 'นำเข้า',
-    thb: 'บาท', gems: 'เพชร', worth: 'มูลค่า', empty: 'ยังไม่มีข้อเสนอ เพิ่มรายการแรกจากแผงด้านขวา', emptyPublic: 'ยังไม่มีข้อเสนอ',
+    thb: 'บาท', gems: 'เพชร', worth: 'มูลค่า', empty: 'ยังไม่มีข้อเสนอ เพิ่มรายการแรกจากแผงด้านขวา', emptyPublic: 'ยังไม่มีข้อเสนอ', emptyTH: n => `ยังไม่มีข้อเสนอสำหรับ TH${n}`, th: 'ทาวน์ฮอลล์', allTH: 'ทุก TH',
     hintItems: 'เพิ่มไอเทมเพื่อดูความคุ้ม', hintPrice: 'กรอกราคาเพื่อดูความคุ้ม',
     save_n: (x, o) => `ประหยัด ${x} บาท จากราคาเพชร ${o} บาท`, over_n: (x, o) => `จ่ายเกิน ${x} บาท จากราคาเพชร ${o} บาท`,
     stats: (n, avg) => `${n} ข้อเสนอ · เฉลี่ย ${avg}%`,
@@ -391,6 +407,7 @@ function sanitize(list) {
       date: /^\d{4}-\d{2}-\d{2}$/.test(o.date) ? o.date : today(),
       price: Math.max(0, Number(o.price) || 0),
       extraGems: posInt(o.extraGems),
+      th: THS.includes(Number(o.th)) ? Number(o.th) : null,   // null = every town hall
       items,
     };
   });
@@ -446,8 +463,8 @@ function renderChrome() {
   document.documentElement.lang = lang;
   document.title = `${t('title')} · KLAWKLA`;
   $('t-title').textContent = t('title');
-  $('t-offers').textContent = t('offers');
-  $('t-order').textContent = offers.length > 1 ? t('order') : '';
+  $('th-bar').innerHTML = THS.map(n => `<button type="button" class="th-btn" data-th="${n}" aria-current="${n === curTH}"><img src="images/th${n}.webp" alt="">TH${n}</button>`).join('');
+  $('l-th').textContent = t('th');
   $('t-form').textContent = editingId ? t('editOffer') : t('newOffer');
   $('l-name').textContent = t('name');
   $('l-date').textContent = t('date');
@@ -460,18 +477,21 @@ function renderChrome() {
   $('btn-panel').setAttribute('aria-expanded', String(panelOpen));
   $('btn-export').textContent = t('exp');
   $('btn-import').textContent = t('imp');
-  if (offers.length) {
-    const avg = Math.round(offers.reduce((s, o) => s + evaluate(o.items, o.extraGems, o.price).pct, 0) / offers.length);
-    $('stats').textContent = t('stats')(offers.length, avg);
+  const shown = visibleOffers();
+  if (shown.length) {
+    const avg = Math.round(shown.reduce((s, o) => s + evaluate(o.items, o.extraGems, o.price).pct, 0) / shown.length);
+    $('stats').textContent = `TH${curTH} · ` + t('stats')(shown.length, avg);
   } else $('stats').textContent = '';
   $('sync').textContent = remote ? t('synced') : t('localOnly');
   $('sync').classList.toggle('is-on', remote);
 }
 
+const visibleOffers = () => offers.filter(o => !o.th || o.th === curTH);
 function renderStrip() {
   const strip = $('strip');
-  if (!offers.length) { strip.innerHTML = `<p class="empty">${PUBLIC ? t('emptyPublic') : t('empty')}</p>`; return; }
-  const sorted = offers.map((o, i) => [o, i]).sort((a, b) => b[0].date.localeCompare(a[0].date) || b[1] - a[1]).map(x => x[0]);
+  const shown = visibleOffers();
+  if (!shown.length) { strip.innerHTML = `<p class="empty">${offers.length ? t('emptyTH')(curTH) : PUBLIC ? t('emptyPublic') : t('empty')}</p>`; return; }
+  const sorted = shown.map((o, i) => [o, i]).sort((a, b) => b[0].date.localeCompare(a[0].date) || b[1] - a[1]).map(x => x[0]);
   const card = o => {
     const v = evaluate(o.items, o.extraGems, o.price);
     const rows = ITEMS.filter(i => o.items[i.id]).map(i => `<li>
@@ -479,7 +499,7 @@ function renderStrip() {
         <span class="name">${i[lang]}</span><span class="qty">×${fmt(o.items[i.id])}</span></li>`).join('')
       + (o.extraGems ? `<li><span class="ico">${gemIcon}</span><span class="name">${t('gems')}</span><span class="qty">×${fmt(o.extraGems)}</span></li>` : '');
     return `<article class="card${o.id === editingId ? ' is-editing' : ''}" data-tier="${v.tier}" data-id="${esc(o.id)}">
-      <div class="card-head"><h3>${esc(o.name || t('untitled'))}</h3></div>
+      <div class="card-head"><h3>${esc(o.name || t('untitled'))}</h3>${o.th ? `<span class="th-tag"><img src="images/th${o.th}.webp" alt="">TH${o.th}</span>` : `<span class="th-tag th-tag--all">${t('allTH')}</span>`}</div>
       <ul class="card-items">${rows}</ul>
       <div class="card-foot">
         <div class="card-price"><span class="num">${fmt(o.price)}<small>${t('thb')}</small></span><span class="pct">${pctText(v.pct)}</span></div>
@@ -559,15 +579,27 @@ function renderResult() {
 function renderAll() { renderChrome(); renderStrip(); renderCatalog(); renderResult(); }
 
 /* ── Form ── */
+function fillTHSelect(sel) {
+  $('f-th').innerHTML = THS.map(n => `<option value="${n}"${n === sel ? ' selected' : ''}>TH${n}</option>`).join('')
+    + `<option value=""${sel ? '' : ' selected'}>${t('allTH')}</option>`;
+}
+function setTH(n, push = true) {
+  curTH = n;
+  if (push) history.pushState(null, '', '?th=' + n);
+  if (!editingId) fillTHSelect(n);
+  renderAll();
+}
 function resetForm() {
   editingId = null; draft = {};
   $('f-name').value = ''; $('f-price').value = ''; $('f-extra').value = ''; $('f-date').value = today();
+  fillTHSelect(curTH);
   renderAll();
 }
 function loadOffer(o) {
   if (PUBLIC) return;
   editingId = o.id; draft = { ...o.items };
   panelOpen = true;
+  fillTHSelect(o.th);
   $('f-name').value = o.name; $('f-date').value = o.date; $('f-price').value = o.price; $('f-extra').value = o.extraGems || '';
   renderAll();
   $('f-name').focus();
@@ -578,7 +610,9 @@ function saveOffer() {
   const data = {
     name: $('f-name').value.trim(), date: $('f-date').value || today(),
     price: parseFloat($('f-price').value) || 0, extraGems: posInt($('f-extra').value), items,
+    th: Number($('f-th').value) || null,
   };
+  if (data.th && data.th !== curTH) setTH(data.th);   // show the offer you just saved
   let offer = offers.find(o => o.id === editingId);
   if (offer) Object.assign(offer, data);
   else offers.push(offer = { id: newId(), ...data });
@@ -654,6 +688,11 @@ function renderInfo() {
   $('info-items').innerHTML = ITEMS.map(i => `<tr><td><img src="images/${i.img || i.id + '.webp'}" alt="" loading="lazy">${i.th}</td><td>${gemAmt(i.gems)}</td></tr>`).join('');
   $('info-tiers').innerHTML = TIERS.map((x, k) => `<tr><td>${x.min === -Infinity ? `ต่ำกว่า ${TIERS[k - 1].min}%` : `${x.min}% ขึ้นไป`}</td><td><span class="tag pill" data-tier="${x.key}">${I18N.th[x.key]}</span></td></tr>`).join('');
 }
+$('th-bar').addEventListener('click', e => {
+  const b = e.target.closest('[data-th]');
+  if (b && Number(b.dataset.th) !== curTH) { setTH(Number(b.dataset.th)); window.scrollTo(0, 0); }
+});
+window.addEventListener('popstate', () => setTH(thFromURL(), false));
 $('btn-info').addEventListener('click', () => { renderInfo(); $('info').showModal(); });
 $('info-close').addEventListener('click', () => $('info').close());
 $('info').addEventListener('click', e => { if (e.target === $('info')) $('info').close(); });
