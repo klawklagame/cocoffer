@@ -363,7 +363,7 @@ const GEM_PACKS = [
   { gems: 2500, thb: 299 }, { gems: 6500, thb: 729 }, { gems: 14000, thb: 1450 }, { gems: 30000, thb: 2990 },
 ];
 const THS = [19, 18, 17, 16, 15, 14, 13, 12, 11];   // newest town hall first
-const TH_IMG_V = 2;   // bump when a town hall picture changes, so browsers drop their old copy
+const TH_IMG_V = 3;   // bump when a town hall picture changes, so browsers drop their old copy
 const thFromURL = () => { const n = Number(new URLSearchParams(location.search).get('th')); return THS.includes(n) ? n : THS[0]; };
 let curTH = thFromURL();
 const TIERS = [
