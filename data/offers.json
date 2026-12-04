@@ -1148,5 +1148,40 @@
       "researchpotion": 1
     },
     "th": 11
+  },
+  {
+    "id": "2026-12-04-th18-everything-95",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-04",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-04-th19-researcher-guide-39",
+    "name": "คู่มือนักวิจัย",
+    "date": "2026-12-04",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "researchpotion": 1,
+      "resourcepotion": 1,
+      "powerpotion": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-04-th19-magic-mix-95",
+    "name": "รวมมิตรเวทมนตร์",
+    "date": "2026-12-04",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofspells": 1
+    },
+    "th": 19
   }
 ]
