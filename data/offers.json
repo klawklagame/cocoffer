@@ -1183,5 +1183,32 @@
       "bookofspells": 1
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-04-th17-power-up-potions-69",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-04",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "resourcepotion": 1,
+      "superpotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-04-th17-fast-build-95",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-04",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 1,
+      "resourcepotion": 2
+    },
+    "th": 17
   }
 ]
