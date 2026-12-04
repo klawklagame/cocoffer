@@ -411,10 +411,9 @@ let lang = 'th';
 let offers = [];
 let draft = {};          // itemId -> qty
 let editingId = null;
-let panelOpen = true;
+let panelOpen = false;   // add-offer panel starts minimized on every load and screen size
 let dayOpen = {};        // date -> true/false the user chose; unset = only newest open
 let remote = false;
-try { panelOpen = localStorage.getItem('cocoffer.panel') !== 'off'; } catch {}
 try { dayOpen = JSON.parse(localStorage.getItem('cocoffer.days') || '{}') || {}; } catch {}
 
 const $ = id => document.getElementById(id);
@@ -741,7 +740,6 @@ $('info').addEventListener('click', e => { if (e.target === $('info')) $('info')
 
 $('btn-panel').addEventListener('click', () => {
   panelOpen = !panelOpen;
-  try { localStorage.setItem('cocoffer.panel', panelOpen ? 'on' : 'off'); } catch {}
   renderAll();
   if (panelOpen) showPanel();
 });
