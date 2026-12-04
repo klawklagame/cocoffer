@@ -1150,6 +1150,20 @@
     "th": 11
   },
   {
+    "id": "2026-12-04-th18-base-building-101-69",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-04",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "resourcepotion": 1,
+      "petpotion": 1
+    },
+    "th": 18
+  },
+  {
     "id": "2026-12-04-th18-everything-95",
     "name": "ได้ทุกอย่าง",
     "date": "2026-12-04",
@@ -1210,5 +1224,170 @@
       "resourcepotion": 2
     },
     "th": 17
+  },
+  {
+    "id": "2026-12-04-th11-elixir-rush-39",
+    "name": "น้ำอมฤตเร่งด่วน",
+    "date": "2026-12-04",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "elixir": 5600000,
+      "researchpotion": 2
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-04-th11-builder-potion-69",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-04",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "superpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-04-th12-fighter-spell-69",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-04",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "superpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-04-th12-magic-mix-95",
+    "name": "รวมมิตรเวทมนตร์",
+    "date": "2026-12-04",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofspells": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-04-th13-base-building-101-69",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-04",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "researchpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-04-th13-open-library-149",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-04",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "builderpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-04-th14-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-04",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "powerpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-04-th14-mighty-hero-95",
+    "name": "ผู้กล้าทรงพลัง",
+    "date": "2026-12-04",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-04-th15-base-building-101-69",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-04",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "heropotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-04-th12-generous-249",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-04",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "resourcepotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-04-th15-generous-249",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-04",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "resourcepotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-04-th16-solo-battle-39",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-04",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-04-th16-bookworm-95",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-04",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 1,
+      "researchpotion": 2,
+      "resourcepotion": 1
+    },
+    "th": 16
   }
 ]
