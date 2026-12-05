@@ -1389,5 +1389,117 @@
       "resourcepotion": 1
     },
     "th": 16
+  },
+  {
+    "id": "2026-12-05-th11-building-wisdom-149",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-05",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 4
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-05-th12-rush-build-149",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-05",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 3,
+      "researchpotion": 3
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-05-th13-open-library-149",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-05",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1,
+      "researchpotion": 4
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-05-th14-open-library-149",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-05",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1,
+      "researchpotion": 4
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-05-th15-rush-build-299",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-05",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 2,
+      "bookofheroes": 3,
+      "builderpotion": 5
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-05-th16-generous-149",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-05",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-05-th17-bookworm-299",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-05",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 2,
+      "bookofheroes": 3,
+      "builderpotion": 5
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-05-th18-bookworm-299",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-05",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 2,
+      "bookofheroes": 3,
+      "builderpotion": 5
+    },
+    "th": 18
   }
 ]
