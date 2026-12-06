@@ -1501,5 +1501,17 @@
       "builderpotion": 5
     },
     "th": 18
+  },
+  {
+    "id": "2026-12-06-th18-open-library-69",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-06",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 18
   }
 ]
