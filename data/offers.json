@@ -1559,5 +1559,222 @@
       "researchpotion": 1
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-09-th11-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-09",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "superpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-09-th11-fighter-spell-69",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-09",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "powerpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-09-th12-hero-birth-69",
+    "name": "กำเนิดผู้กล้า",
+    "date": "2026-12-09",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "powerpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-09-th12-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-09",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookofspells": 1,
+      "builderpotion": 4,
+      "researchpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-09-th13-master-builder-149",
+    "name": "ยอดนักสร้าง",
+    "date": "2026-12-09",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2,
+      "researchpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-09-th13-rush-build-329",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-09",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "resourcepotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-09-th14-fight-on-39",
+    "name": "สู้ขาดใจ",
+    "date": "2026-12-09",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-09-th14-open-library-69",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-09",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-09-th16-open-library-249",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-09",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "resourcepotion": 2
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-09-th16-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-09",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "builderpotion": 3
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-09-th17-fighter-spell-69",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-09",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "powerpotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-09-th17-master-builder-329",
+    "name": "ยอดนักสร้าง",
+    "date": "2026-12-09",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 4
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-09-th18-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-09",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-09-th18-everything-299",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-09",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookofspells": 1,
+      "builderpotion": 4
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-09-th19-solo-battle-39",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-09",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-09-th19-rush-build-329",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-09",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 1,
+      "bookoffighting": 1
+    },
+    "th": 19
   }
 ]
