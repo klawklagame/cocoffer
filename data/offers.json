@@ -1723,6 +1723,19 @@
     "th": 15
   },
   {
+    "id": "2026-12-09-th15-power-up-potions-69",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-09",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 2,
+      "heropotion": 1,
+      "petpotion": 2
+    },
+    "th": 15
+  },
+  {
     "id": "2026-12-09-th16-open-library-249",
     "name": "เปิดห้องสมุด",
     "date": "2026-12-09",
