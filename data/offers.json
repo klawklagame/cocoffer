@@ -1736,6 +1736,22 @@
     "th": 15
   },
   {
+    "id": "2026-12-09-th15-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-09",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "resourcepotion": 2
+    },
+    "th": 15
+  },
+  {
     "id": "2026-12-09-th16-open-library-249",
     "name": "เปิดห้องสมุด",
     "date": "2026-12-09",
