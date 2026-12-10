@@ -2049,5 +2049,18 @@
       "glowy-ore": 475
     },
     "th": 14
+  },
+  {
+    "id": "2026-12-10-th15-busy-blacksmith-69",
+    "name": "ช่างตีเหล็กแสนยุ่ง",
+    "date": "2026-12-10",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 2800,
+      "starry-ore": 9,
+      "glowy-ore": 110
+    },
+    "th": 15
   }
 ]
