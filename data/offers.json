@@ -1945,5 +1945,18 @@
       "glowy-ore": 85
     },
     "th": 12
+  },
+  {
+    "id": "2026-12-10-th12-full-gear-149",
+    "name": "อุปกรณ์จัดเต็ม",
+    "date": "2026-12-10",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 5800,
+      "starry-ore": 18,
+      "glowy-ore": 180
+    },
+    "th": 12
   }
 ]
