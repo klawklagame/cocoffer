@@ -2231,5 +2231,18 @@
       "glowy-ore": 280
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-10-th19-super-power-pack-299",
+    "name": "ห่อพลังซุเปอร์",
+    "date": "2026-12-10",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "shiny-ore": 14000,
+      "starry-ore": 60,
+      "glowy-ore": 600
+    },
+    "th": 19
   }
 ]
