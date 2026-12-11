@@ -2404,5 +2404,34 @@
       "researchpotion": 5
     },
     "th": 14
+  },
+  {
+    "id": "2026-12-11-th15-building-wisdom-149",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-11",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "builderpotion": 3,
+      "researchpotion": 3,
+      "resourcepotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-11-th15-rush-build-299",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-11",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookofspells": 1,
+      "builderpotion": 2
+    },
+    "th": 15
   }
 ]
