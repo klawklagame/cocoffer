@@ -2283,5 +2283,47 @@
       "powerpotion": 1
     },
     "th": 11
+  },
+  {
+    "id": "2026-12-11-th12-power-up-potions-69",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "powerpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-11-th12-rush-build-149",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-11",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 3,
+      "researchpotion": 3
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-11-th12-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-11",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 210000,
+      "elixir": 13000000,
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 3
+    },
+    "th": 12
   }
 ]
