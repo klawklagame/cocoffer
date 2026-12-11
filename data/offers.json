@@ -2244,5 +2244,32 @@
       "glowy-ore": 600
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-11-th11-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-11",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "heropotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-11-th11-master-builder-149",
+    "name": "ยอดนักสร้าง",
+    "date": "2026-12-11",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookofheroes": 3,
+      "builderpotion": 3,
+      "powerpotion": 1
+    },
+    "th": 11
   }
 ]
