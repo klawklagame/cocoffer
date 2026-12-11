@@ -2488,5 +2488,33 @@
       "builderpotion": 3
     },
     "th": 17
+  },
+  {
+    "id": "2026-12-11-th18-base-building-101-69",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "researchpotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-11-th18-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-11",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "petpotion": 4
+    },
+    "th": 18
   }
 ]
