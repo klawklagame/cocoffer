@@ -2516,5 +2516,33 @@
       "petpotion": 4
     },
     "th": 18
+  },
+  {
+    "id": "2026-12-11-th19-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-11-th19-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-11",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "builderpotion": 4,
+      "researchpotion": 2
+    },
+    "th": 19
   }
 ]
