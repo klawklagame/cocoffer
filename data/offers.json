@@ -2433,5 +2433,33 @@
       "builderpotion": 2
     },
     "th": 15
+  },
+  {
+    "id": "2026-12-11-th16-fighter-spell-69",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "superpotion": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-11-th16-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-11",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "researchpotion": 4,
+      "petpotion": 3
+    },
+    "th": 16
   }
 ]
