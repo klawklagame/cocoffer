@@ -2259,6 +2259,18 @@
     "th": 11
   },
   {
+    "id": "2026-12-11-th11-builder-potion-69",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "superpotion": 1
+    },
+    "th": 11
+  },
+  {
     "id": "2026-12-11-th11-master-builder-149",
     "name": "ยอดนักสร้าง",
     "date": "2026-12-11",
