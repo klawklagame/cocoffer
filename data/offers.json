@@ -2325,5 +2325,45 @@
       "researchpotion": 3
     },
     "th": 12
+  },
+  {
+    "id": "2026-12-11-th13-builder-potion-39",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-11",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "resourcepotion": 1,
+      "powerpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-11-th13-hero-birth-95",
+    "name": "กำเนิดผู้กล้า",
+    "date": "2026-12-11",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-11-th13-generous-149",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-11",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1,
+      "researchpotion": 5
+    },
+    "th": 13
   }
 ]
