@@ -2461,5 +2461,32 @@
       "petpotion": 3
     },
     "th": 16
+  },
+  {
+    "id": "2026-12-11-th17-builder-potion-69",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "resourcepotion": 2
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-11-th17-everything-249",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-11",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 3
+    },
+    "th": 17
   }
 ]
