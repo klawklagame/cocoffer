@@ -2365,5 +2365,44 @@
       "researchpotion": 5
     },
     "th": 13
+  },
+  {
+    "id": "2026-12-11-th14-fighter-spell-69",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-11",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "petpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-11-th14-solo-battle-95",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-11",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-11-th14-generous-149",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-11",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1,
+      "researchpotion": 5
+    },
+    "th": 14
   }
 ]
