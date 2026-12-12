@@ -2611,5 +2611,175 @@
       "researchpotion": 1
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-12-th12-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-12",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-12-th12-open-library-95",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-12",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 2
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-12-th12-generous-149",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-12",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1,
+      "researchpotion": 5
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-12-th13-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-12",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-12-th13-open-library-95",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-12",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-12-th14-hero-night-69",
+    "name": "ค่ำคืนแห่งผู้กล้า",
+    "date": "2026-12-12",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-12-th14-generous-149",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-12",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "researchpotion": 2
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-12-th16-bookworm-69",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-12",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-12-th16-bookworm-249",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-12",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-12-th17-fight-hard-39",
+    "name": "สู้ขาดใจ",
+    "date": "2026-12-12",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-12-th17-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-12",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "builderpotion": 4,
+      "researchpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-12-th18-fight-hard-39",
+    "name": "สู้ขาดใจ",
+    "date": "2026-12-12",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-12-th18-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-12",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 350000,
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 3,
+      "researchpotion": 1
+    },
+    "th": 18
   }
 ]
