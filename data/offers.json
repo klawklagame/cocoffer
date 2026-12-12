@@ -2569,5 +2569,19 @@
       "researchpotion": 1
     },
     "th": 11
+  },
+  {
+    "id": "2026-12-12-th15-hero-night-149",
+    "name": "ค่ำคืนแห่งผู้กล้า",
+    "date": "2026-12-12",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "builderpotion": 5,
+      "researchpotion": 5,
+      "resourcepotion": 3
+    },
+    "th": 15
   }
 ]
