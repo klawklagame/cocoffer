@@ -527,7 +527,7 @@ function renderStrip() {
   const strip = $('strip');
   const shown = visibleOffers();
   if (!shown.length) { strip.innerHTML = `<p class="empty">${offers.length ? t('emptyTH')(curTH) : PUBLIC ? t('emptyPublic') : t('empty')}</p>`; return; }
-  const sorted = shown.map((o, i) => [o, i]).sort((a, b) => b[0].date.localeCompare(a[0].date) || b[1] - a[1]).map(x => x[0]);
+  const sorted = shown.map((o, i) => [o, i]).sort((a, b) => b[0].date.localeCompare(a[0].date) || b[0].price - a[0].price || b[1] - a[1]).map(x => x[0]);
   const card = o => {
     const v = evaluate(o.items, o.extraGems, o.price);
     const rows = ITEMS.filter(i => o.items[i.id]).map(i => `<li>
