@@ -2544,5 +2544,30 @@
       "researchpotion": 2
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-12-th11-bookworm-95",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-12",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-12-th11-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-12",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 11
   }
 ]
