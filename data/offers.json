@@ -2583,5 +2583,33 @@
       "resourcepotion": 3
     },
     "th": 15
+  },
+  {
+    "id": "2026-12-12-th19-hero-birth-69",
+    "name": "กำเนิดผู้กล้า",
+    "date": "2026-12-12",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "heropotion": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-12-th19-rush-build-329",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-12",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "researchpotion": 1
+    },
+    "th": 19
   }
 ]
