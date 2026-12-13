@@ -2781,5 +2781,34 @@
       "researchpotion": 1
     },
     "th": 18
+  },
+  {
+    "id": "2026-12-13-th15-researcher-guide-39",
+    "name": "คู่มือนักวิจัย",
+    "date": "2026-12-13",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "researchpotion": 2,
+      "superpotion": 1,
+      "heropotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-13-th15-master-builder-329",
+    "name": "ยอดนักสร้าง",
+    "date": "2026-12-13",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 1,
+      "bookoffighting": 1,
+      "builderpotion": 2
+    },
+    "th": 15
   }
 ]
