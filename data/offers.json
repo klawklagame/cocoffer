@@ -2863,5 +2863,32 @@
       "builderpotion": 1
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-14-th12-solo-battle-39",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-14",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-14-th12-giveaway-249",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-14",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "researchpotion": 1
+    },
+    "th": 12
   }
 ]
