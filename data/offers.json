@@ -2810,5 +2810,58 @@
       "builderpotion": 2
     },
     "th": 15
+  },
+  {
+    "id": "2026-12-14-th11-gold-rush-39",
+    "name": "ทองพลุ่งพล่าน",
+    "date": "2026-12-14",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "gold": 5600000,
+      "researchpotion": 2
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-14-th11-builder-potion-69",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-14",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "resourcepotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-14-th19-rush-build-149",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-14",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookoffighting": 1,
+      "researchpotion": 2,
+      "resourcepotion": 2
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-14-th19-everything-249",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-14",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookofspells": 1,
+      "builderpotion": 1
+    },
+    "th": 19
   }
 ]
