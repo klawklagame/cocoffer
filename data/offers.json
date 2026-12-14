@@ -2890,5 +2890,142 @@
       "researchpotion": 1
     },
     "th": 12
+  },
+  {
+    "id": "2026-12-14-th13-solo-battle-39",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-14",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-14-th13-bookworm-249",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-14",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "researchpotion": 3
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-14-th14-master-spellcaster-69",
+    "name": "ยอดนักร่ายเวทย์",
+    "date": "2026-12-14",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofspells": 1,
+      "researchpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-14-th14-everything-95",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-14",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "resourcepotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-14-th16-power-boost-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-14",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-14-th16-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-14",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "petpotion": 3
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-14-th17-master-spellcaster-69",
+    "name": "ยอดนักร่ายเวทย์",
+    "date": "2026-12-14",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofspells": 1,
+      "researchpotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-14-th17-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-14",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 240000,
+      "gold": 14000000,
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 1,
+      "builderpotion": 4
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-14-th18-solo-battle-95",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-14",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-14-th18-open-library-249",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-14",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "bookofspells": 1
+    },
+    "th": 18
   }
 ]
