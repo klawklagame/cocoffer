@@ -3063,5 +3063,17 @@
       "petpotion": 5
     },
     "th": 16
+  },
+  {
+    "id": "2026-12-15-th17-dark-arts-69",
+    "name": "ศาสตร์มืด",
+    "date": "2026-12-15",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 120000,
+      "petpotion": 5
+    },
+    "th": 17
   }
 ]
