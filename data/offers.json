@@ -3087,5 +3087,19 @@
       "petpotion": 5
     },
     "th": 18
+  },
+  {
+    "id": "2026-12-16-th16-fight-hard-429",
+    "name": "สู้ขาดใจ",
+    "date": "2026-12-16",
+    "price": 429,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 2,
+      "runeofgold": 2,
+      "runeofelixir": 2,
+      "bookofheroes": 3
+    },
+    "th": 16
   }
 ]
