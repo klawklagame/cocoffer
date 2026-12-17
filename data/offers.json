@@ -3347,5 +3347,90 @@
       "researchpotion": 4
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-17-th11-progress-chance-149",
+    "name": "โอกาสก้าวหน้า",
+    "date": "2026-12-17",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookofheroes": 3,
+      "builderpotion": 1,
+      "researchpotion": 5
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-17-th12-bookworm-429",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-17",
+    "price": 429,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 2,
+      "runeofgold": 2,
+      "runeofelixir": 2,
+      "bookofeverything": 2
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-17-th13-hero-night-299",
+    "name": "ค่ำคืนแห่งผู้กล้า",
+    "date": "2026-12-17",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 2,
+      "bookofheroes": 3,
+      "builderpotion": 5,
+      "researchpotion": 5
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-17-th14-bookworm-149",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-17",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofheroes": 3,
+      "bookoffighting": 1,
+      "builderpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-17-th15-bookworm-299",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-17",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 1,
+      "bookoffighting": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-17-th15-researcher-guide-39",
+    "name": "คู่มือนักวิจัย",
+    "date": "2026-12-17",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "researchpotion": 1,
+      "resourcepotion": 2,
+      "superpotion": 1,
+      "heropotion": 1
+    },
+    "th": 15
   }
 ]
