@@ -3588,5 +3588,32 @@
       "builderpotion": 1
     },
     "th": 16
+  },
+  {
+    "id": "2026-12-19-th17-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-19",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-19-th17-open-library-249",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-19",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "petpotion": 4
+    },
+    "th": 17
   }
 ]
