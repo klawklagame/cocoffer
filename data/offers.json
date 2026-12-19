@@ -3446,19 +3446,6 @@
     "th": 11
   },
   {
-    "id": "2026-12-19-th11-resource-source-125",
-    "name": "แหล่งทรัพยากร",
-    "date": "2026-12-19",
-    "price": 125,
-    "extraGems": 0,
-    "items": {
-      "buildergold": 5000000,
-      "builderelixir": 5000000,
-      "clocktowerpotion": 15
-    },
-    "th": 11
-  },
-  {
     "id": "2026-12-19-th11-gold-rush-39",
     "name": "ทองพลุ่งพล่าน",
     "date": "2026-12-19",
