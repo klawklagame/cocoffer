@@ -3545,5 +3545,19 @@
       "researchpotion": 1
     },
     "th": 14
+  },
+  {
+    "id": "2026-12-19-th15-get-everything-299",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-19",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 2,
+      "bookofheroes": 3,
+      "builderpotion": 4
+    },
+    "th": 15
   }
 ]
