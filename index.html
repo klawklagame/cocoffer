@@ -302,7 +302,7 @@ select.input { appearance: none; cursor: pointer; background-image: linear-gradi
         <li>เทียบกับราคาข้อเสนอ: <b>% ความคุ้ม = (มูลค่า − ราคา) ÷ มูลค่า</b> และ <b>ประหยัด = มูลค่า − ราคา</b></li>
       </ol>
       <p class="info-ex">ตัวอย่าง: ข้อเสนอมูลค่า 600 บาท ขายราคา 150 บาท → ประหยัด 450 บาท = +75%</p>
-      <p class="info-ex"><b>ทองคำ / น้ำอมฤต</b> คิดตามราคาเพชรที่เกมใช้ซื้อทรัพยากร: 1,000,000 = 250 เพชร, 10,000,000 = 2,000 เพชร และเพิ่มประมาณ 194 เพชรต่อทุก 1,000,000 (เช่น 3,100,000 = 658 เพชร) · <b>น้ำอมฤตมืด</b> แพงกว่า 100 เท่า: 10,000 = 250 เพชร, 100,000 = 2,000 เพชร (เช่น 50,000 = 1,028 เพชร)</p>
+      <p class="info-ex"><b>ทองคำ / น้ำอมฤต</b> คิดตามราคาเพชรที่เกมใช้ซื้อทรัพยากร: 1,000,000 = 250 เพชร, 10,000,000 = 2,000 เพชร และเพิ่มประมาณ 194 เพชรต่อทุก 1,000,000 (เช่น 3,100,000 = 658 เพชร) · <b>น้ำอมฤตมืด</b> แพงกว่า 100 เท่า: 10,000 = 250 เพชร, 100,000 = 2,000 เพชร (เช่น 50,000 = 1,028 เพชร) · <b>ทองคำ / น้ำอมฤตช่างก่อสร้าง</b>: 1,000,000 = 500 เพชร, 10,000,000 = 4,000 เพชร (เช่น 5,000,000 = 2,056 เพชร)</p>
     </section>
     <section>
       <h3>ราคาแพ็คเพชร</h3>
@@ -352,10 +352,15 @@ const ITEMS = [
   { id: 'starry-ore', en: 'Starry Ore', th: 'แร่ประกายดาว', gems: 20, cat: 'ores' },
   { id: 'wallring', en: 'Wall Ring', th: 'แหวนกำแพง', gems: 35, cat: 'other' },
   { id: 'shovelofobstacles', en: 'Shovel', th: 'พลั่วแห่งสิ่งกีดขวาง', gems: 500, cat: 'other' },
+  // no known shop gem price, so it adds nothing to an offer's value
+  { id: 'builderstarjar', en: 'Builder Star Jar', th: 'โหลดาวช่างก่อสร้าง', gems: 0, cat: 'other', dot: '#6fa8ff' },
   // resources: valued at the in-game gem price to buy them (resGems); res = how many gold/elixir one unit is worth
   { id: 'gold', en: 'Gold', th: 'ทองคำ', gems: 0, res: 1, cat: 'resources', dot: '#ffcc33' },
   { id: 'elixir', en: 'Elixir', th: 'น้ำอมฤต', gems: 0, res: 1, cat: 'resources', dot: '#d65cff' },
   { id: 'darkelixir', en: 'Dark Elixir', th: 'น้ำอมฤตมืด', gems: 0, res: 100, cat: 'resources', dot: '#4a3560' },
+  // Builder Base resources use their own gem prices (curve: 'builder')
+  { id: 'buildergold', en: 'Builder Gold', th: 'ทองคำช่างก่อสร้าง', gems: 0, res: 1, curve: 'builder', cat: 'resources', dot: '#e0a800' },
+  { id: 'builderelixir', en: 'Builder Elixir', th: 'น้ำอมฤตช่างก่อสร้าง', gems: 0, res: 1, curve: 'builder', cat: 'resources', dot: '#7a3cff' },
 ];
 const ITEM = Object.fromEntries(ITEMS.map(i => [i.id, i]));
 const CATS = ['books', 'potions', 'runes', 'ores', 'other', 'resources'];
@@ -481,19 +486,23 @@ function gemsToTHB(total) {
   thbCache.set(total, out);
   return out;
 }
-/* In-game gem price for resources: straight lines between [gold/elixir, gems] points.
-   Matches 26 in-game prices (TH9-TH19) from 385,600 up; gold = elixir, dark elixir = 100x elixir.
-   The points below 100k are not checked in game. */
-const RES_POINTS = [[100, 1], [1e3, 5], [1e4, 25], [1e5, 100], [1e6, 250], [1e7, 2000]];
-function resGems(q) {
+/* In-game gem price for resources: straight lines between [amount, gems] points.
+   Home Village: gold = elixir, dark elixir = 100x elixir. Builder Base gold and elixir have their own prices. */
+const RES_AMOUNTS = [100, 1e3, 1e4, 1e5, 1e6, 1e7];
+const RES_GEMS = {
+  home: [1, 5, 20, 100, 250, 2000],
+  builder: [1, 10, 40, 200, 500, 4000],
+};
+function resGems(q, curve = 'home') {
   if (q <= 0) return 0;
   if (q <= 100) return 1;
+  const g = RES_GEMS[curve];
   let i = 1;
-  while (i < RES_POINTS.length - 1 && q > RES_POINTS[i][0]) i++;
-  const [q0, g0] = RES_POINTS[i - 1], [q1, g1] = RES_POINTS[i];
-  return Math.round(g0 + (q - q0) * (g1 - g0) / (q1 - q0));
+  while (i < RES_AMOUNTS.length - 1 && q > RES_AMOUNTS[i]) i++;
+  const slope = (g[i] - g[i - 1]) / (RES_AMOUNTS[i] - RES_AMOUNTS[i - 1]);
+  return Math.round(g[i - 1] + (q - RES_AMOUNTS[i - 1]) * slope);
 }
-const gemsFor = (id, q) => ITEM[id].res ? resGems(q * ITEM[id].res) : ITEM[id].gems * q;
+const gemsFor = (id, q) => ITEM[id].res ? resGems(q * ITEM[id].res, ITEM[id].curve) : ITEM[id].gems * q;
 function totalGems(items, extra) {
   return Object.entries(items).reduce((s, [id, q]) => s + gemsFor(id, q), 0) + (extra || 0);
 }

@@ -3432,5 +3432,54 @@
       "heropotion": 1
     },
     "th": 15
+  },
+  {
+    "id": "2026-12-19-th11-instant-rush-39",
+    "name": "เร่งด่วนทันใจ",
+    "date": "2026-12-19",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "clocktowerpotion": 5,
+      "builderstarjar": 10
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-19-th11-resource-source-125",
+    "name": "แหล่งทรัพยากร",
+    "date": "2026-12-19",
+    "price": 125,
+    "extraGems": 0,
+    "items": {
+      "buildergold": 5000000,
+      "builderelixir": 5000000,
+      "clocktowerpotion": 15
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-19-th11-gold-rush-39",
+    "name": "ทองพลุ่งพล่าน",
+    "date": "2026-12-19",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "gold": 5600000,
+      "researchpotion": 2
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-19-th11-builder-potion-69",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-19",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "resourcepotion": 1
+    },
+    "th": 11
   }
 ]
