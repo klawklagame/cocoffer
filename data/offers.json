@@ -3468,5 +3468,32 @@
       "resourcepotion": 1
     },
     "th": 11
+  },
+  {
+    "id": "2026-12-19-th12-bookworm-69",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-19",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-19-th12-quick-build-249",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-19",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "resourcepotion": 3
+    },
+    "th": 12
   }
 ]
