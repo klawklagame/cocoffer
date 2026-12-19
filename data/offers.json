@@ -3495,5 +3495,30 @@
       "resourcepotion": 3
     },
     "th": 12
+  },
+  {
+    "id": "2026-12-19-th13-fighter-spell-39",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-19",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "resourcepotion": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-19-th13-power-up-potions-69",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-19",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "powerpotion": 1
+    },
+    "th": 13
   }
 ]
