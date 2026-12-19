@@ -3615,5 +3615,31 @@
       "petpotion": 4
     },
     "th": 17
+  },
+  {
+    "id": "2026-12-19-th18-fight-night-95",
+    "name": "คืนหมัดมวย",
+    "date": "2026-12-19",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookoffighting": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-19-th18-open-library-249",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-19",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "researchpotion": 4
+    },
+    "th": 18
   }
 ]
