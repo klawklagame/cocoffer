@@ -3520,5 +3520,30 @@
       "powerpotion": 1
     },
     "th": 13
+  },
+  {
+    "id": "2026-12-19-th14-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-19",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "powerpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-19-th14-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-19",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 14
   }
 ]
