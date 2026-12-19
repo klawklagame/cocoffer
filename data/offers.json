@@ -3641,5 +3641,30 @@
       "researchpotion": 4
     },
     "th": 18
+  },
+  {
+    "id": "2026-12-19-th19-solo-battle-39",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-19",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-19-th19-mighty-heroes-149",
+    "name": "ผู้กล้าทรงพลัง",
+    "date": "2026-12-19",
+    "price": 149,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 2,
+      "builderpotion": 3,
+      "researchpotion": 2
+    },
+    "th": 19
   }
 ]
