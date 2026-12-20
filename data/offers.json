@@ -3666,5 +3666,193 @@
       "researchpotion": 2
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-20-th11-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-20",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "powerpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-20-th11-open-library-69",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-20",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-20-th12-solo-battle-39",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-20",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-20-th12-bookworm-95",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-20",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 1,
+      "researchpotion": 2,
+      "resourcepotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-20-th14-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-20",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-20-th14-beautiful-home-69",
+    "name": "บ้านสวยด้วยมือเรา",
+    "date": "2026-12-20",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 3,
+      "resourcepotion": 3
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-20-th15-researcher-guide-39",
+    "name": "คู่มือนักวิจัย",
+    "date": "2026-12-20",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "researchpotion": 1,
+      "resourcepotion": 1,
+      "superpotion": 1,
+      "petpotion": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-20-th15-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-20",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 1,
+      "builderpotion": 4,
+      "resourcepotion": 3,
+      "petpotion": 4
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-20-th17-get-everything-299",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-20",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 1,
+      "runeofelixir": 2,
+      "bookofeverything": 2,
+      "bookofheroes": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-20-th18-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-20",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-20-th18-open-library-249",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-20",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "petpotion": 4
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-20-th18-bookworm-299",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-20",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 2,
+      "bookofheroes": 3,
+      "builderpotion": 5
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-20-th19-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-20",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-20-th19-bookworm-329",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-20",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "resourcepotion": 1
+    },
+    "th": 19
   }
 ]
