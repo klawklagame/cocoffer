@@ -3854,5 +3854,348 @@
       "resourcepotion": 1
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-22-th11-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-22",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-22-th11-fight-hard-39",
+    "name": "สู้ขาดใจ",
+    "date": "2026-12-22",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-22-th11-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-22",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-22-th12-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-22",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-22-th12-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-22",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-22-th12-quick-build-329",
+    "name": "สร้างด่วนทันใจ",
+    "date": "2026-12-22",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "researchpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-23-th13-get-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-23",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookofspells": 1,
+      "builderpotion": 3,
+      "researchpotion": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th13-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th13-construction-potions-39",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "resourcepotion": 2,
+      "powerpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th14-get-everything-95",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 2
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th14-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th14-mighty-heroes-69",
+    "name": "ผู้กล้าทรงพลัง",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "elixir": 11000000
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th15-building-wisdom-329",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-23",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th15-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th15-researcher-guide-39",
+    "name": "คู่มือนักวิจัย",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "researchpotion": 1,
+      "superpotion": 1,
+      "petpotion": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th16-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-23",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 4,
+      "petpotion": 2
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th16-bookworm-69",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th16-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th17-open-library-299",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 2,
+      "builderpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th17-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th17-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "powerpotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th18-giveaway-249",
+    "name": "งานนี้แจกไม่อั้น",
+    "date": "2026-12-23",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th18-get-everything-95",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 2
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th18-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th19-open-library-329",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-23",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "researchpotion": 3
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-23-th19-hero-origin-69",
+    "name": "กำเนิดผู้กล้า",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 1,
+      "researchpotion": 2
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-23-th19-big-dig-69",
+    "name": "ขุดครั้งใหญ่",
+    "date": "2026-12-23",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "shovelofobstacles": 5
+    },
+    "th": 19
   }
 ]
