@@ -4197,5 +4197,687 @@
       "shovelofobstacles": 5
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-23-th11-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-23-th11-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-23-th11-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 1000000,
+      "gold": 50000000,
+      "elixir": 50000000,
+      "bookofheroes": 5,
+      "bookofeverything": 4,
+      "builderpotion": 20
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-23-th11-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 500000,
+      "gold": 25000000,
+      "elixir": 25000000,
+      "bookofbuilding": 2,
+      "bookoffighting": 2,
+      "builderpotion": 10
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-23-th11-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "builderpotion": 8,
+      "gold": 15000000,
+      "elixir": 15000000
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-23-th12-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-23-th12-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 1000000,
+      "gold": 50000000,
+      "elixir": 50000000,
+      "bookofheroes": 5,
+      "bookofeverything": 4,
+      "builderpotion": 20
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-23-th12-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 500000,
+      "gold": 25000000,
+      "elixir": 25000000,
+      "bookofbuilding": 2,
+      "bookoffighting": 2,
+      "builderpotion": 10
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-23-th12-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "builderpotion": 8,
+      "gold": 15000000,
+      "elixir": 15000000
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-23-th12-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-23-th13-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th13-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th13-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th13-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th13-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-23-th14-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th14-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th14-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th14-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th14-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-23-th15-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th15-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th15-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th15-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th15-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-23-th16-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th16-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th16-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th16-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th16-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-23-th17-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th17-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th17-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th17-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th17-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-23-th18-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th18-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th18-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th18-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th18-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-23-th19-merry-clashmas-1450",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 1450,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 3,
+      "bookofeverything": 3,
+      "bookofbuilding": 3,
+      "bookoffighting": 3,
+      "runeofdarkelixir": 3,
+      "runeofgold": 3,
+      "runeofelixir": 3
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-23-th19-merry-clashmas-729",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 729,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 300000,
+      "gold": 30000000,
+      "elixir": 30000000,
+      "bookofeverything": 3,
+      "bookofbuilding": 2,
+      "bookoffighting": 2
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-23-th19-merry-clashmas-299",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 299,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 2,
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "runeofgold": 1,
+      "runeofelixir": 1
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-23-th19-merry-clashmas-95",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "bookoffighting": 1,
+      "bookofheroes": 1,
+      "builderpotion": 2
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-23-th19-merry-clashmas-39",
+    "name": "สุขสันต์วันแคลชมาส!",
+    "date": "2026-12-23",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "builderpotion": 3,
+      "researchpotion": 3
+    },
+    "th": 19
   }
 ]
