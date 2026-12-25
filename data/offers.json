@@ -4879,5 +4879,247 @@
       "researchpotion": 3
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-25-th11-town-planning-95",
+    "name": "วางผังเมือง",
+    "date": "2026-12-25",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "builderpotion": 1,
+      "researchpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-25-th11-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "resourcepotion": 2,
+      "powerpotion": 1
+    },
+    "th": 11
+  },
+  {
+    "id": "2026-12-25-th12-building-wisdom-69",
+    "name": "ปรัชญาอาคาร",
+    "date": "2026-12-25",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofbuilding": 1,
+      "researchpotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-25-th12-fighter-spell-39",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "heropotion": 1
+    },
+    "th": 12
+  },
+  {
+    "id": "2026-12-25-th13-bookworm-69",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-25",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-25-th13-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "resourcepotion": 1,
+      "heropotion": 1
+    },
+    "th": 13
+  },
+  {
+    "id": "2026-12-25-th14-open-library-69",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-25",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-25-th14-base-building-101-39",
+    "name": "ก่อสร้างพื้นฐาน 101",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "powerpotion": 1
+    },
+    "th": 14
+  },
+  {
+    "id": "2026-12-25-th15-bookworm-329",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-25",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofdarkelixir": 1,
+      "bookofeverything": 1,
+      "bookofheroes": 1,
+      "bookoffighting": 1,
+      "builderpotion": 2,
+      "resourcepotion": 1
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-25-th15-researcher-guide-39",
+    "name": "คู่มือนักวิจัย",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "researchpotion": 1,
+      "powerpotion": 1,
+      "petpotion": 2
+    },
+    "th": 15
+  },
+  {
+    "id": "2026-12-25-th16-hero-night-329",
+    "name": "ค่ำคืนแห่งผู้กล้า",
+    "date": "2026-12-25",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "resourcepotion": 3,
+      "petpotion": 4
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-25-th16-solo-battle-69",
+    "name": "ศึกลุยเดี่ยว",
+    "date": "2026-12-25",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookoffighting": 1,
+      "researchpotion": 1
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-25-th17-hero-night-249",
+    "name": "ค่ำคืนแห่งผู้กล้า",
+    "date": "2026-12-25",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "builderpotion": 4,
+      "researchpotion": 3
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-25-th17-power-up-potions-39",
+    "name": "น้ำยาเพิ่มพลัง",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "resourcepotion": 2,
+      "powerpotion": 1
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-25-th18-bookworm-249",
+    "name": "หนอนหนังสือ",
+    "date": "2026-12-25",
+    "price": 249,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "builderpotion": 4,
+      "petpotion": 3
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-25-th18-open-library-69",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-25",
+    "price": 69,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "researchpotion": 1
+    },
+    "th": 18
+  },
+  {
+    "id": "2026-12-25-th19-get-everything-329",
+    "name": "ได้ทุกอย่าง",
+    "date": "2026-12-25",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "bookofspells": 1,
+      "researchpotion": 3
+    },
+    "th": 19
+  },
+  {
+    "id": "2026-12-25-th19-fighter-spell-39",
+    "name": "มนตรานักสู้",
+    "date": "2026-12-25",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "builderpotion": 1,
+      "researchpotion": 1,
+      "resourcepotion": 2
+    },
+    "th": 19
   }
 ]
