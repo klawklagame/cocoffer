@@ -5121,5 +5121,61 @@
       "resourcepotion": 2
     },
     "th": 19
+  },
+  {
+    "id": "2026-12-27-th16-builder-potion-329",
+    "name": "น้ำยางานก่อสร้าง",
+    "date": "2026-12-27",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "runeofgold": 1,
+      "runeofelixir": 1,
+      "bookofbuilding": 1,
+      "bookofheroes": 1,
+      "builderpotion": 4,
+      "petpotion": 4
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-27-th16-open-library-95",
+    "name": "เปิดห้องสมุด",
+    "date": "2026-12-27",
+    "price": 95,
+    "extraGems": 0,
+    "items": {
+      "bookofeverything": 1,
+      "builderpotion": 2
+    },
+    "th": 16
+  },
+  {
+    "id": "2026-12-27-th17-city-planning-329",
+    "name": "วางผังเมือง",
+    "date": "2026-12-27",
+    "price": 329,
+    "extraGems": 0,
+    "items": {
+      "darkelixir": 240000,
+      "elixir": 14000000,
+      "bookofbuilding": 1,
+      "bookofheroes": 2,
+      "bookoffighting": 1,
+      "builderpotion": 2
+    },
+    "th": 17
+  },
+  {
+    "id": "2026-12-27-th17-fight-hard-39",
+    "name": "สู้ขาดใจ",
+    "date": "2026-12-27",
+    "price": 39,
+    "extraGems": 0,
+    "items": {
+      "bookofheroes": 1,
+      "resourcepotion": 1
+    },
+    "th": 17
   }
 ]
